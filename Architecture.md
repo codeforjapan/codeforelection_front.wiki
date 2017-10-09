@@ -5,4 +5,6 @@ http://kouhosha.info/
 
 Production branch に push をすると、Circle CI を通じて上記サーバが最新状態に変更されます。
 
-環境としては、Capistrano 
+環境としては、Circle CI と Capistrano を使っています。
+
+サーバ側は、nginx + unicorn です。
