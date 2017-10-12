@@ -4,4 +4,4 @@ Welcome to the codeforelection_front wiki!
 
 [Setup production server](SetupProduction)
 
-[How to deploy]
+[How to deploy](Deployment)
