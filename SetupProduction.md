@@ -18,7 +18,7 @@ cd /tmp
 curl -sSL https://get.rvm.io -o rvm.sh
 cat /tmp/rvm.sh | bash -s stable --rails
 source /home/deployer/.rvm/scripts/rvm
-rvm install 2.4.1
+rvm install 2.4.2
 gem install bundler
 ```
 
@@ -52,6 +52,9 @@ sudo vi /etc/hosts
 
 ```
 sudo apt-get install mysql-server
+cd /etc/mysql/mysql.conf.d
+sudo curl https://raw.githubusercontent.com/codeforjapan/codeforelection_front/master/db-server/my_cfje.cnf -o my_cfje.cnf
+sudo service mysql restart
 ```
 
 ## DB、ユーザ 作成
