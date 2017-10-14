@@ -18,7 +18,7 @@ cd /tmp
 curl -sSL https://get.rvm.io -o rvm.sh
 cat /tmp/rvm.sh | bash -s stable --rails
 source /home/deployer/.rvm/scripts/rvm
-rvm install 2.4.2
+rvm install 2.4.1
 gem install bundler
 ```
 
@@ -59,7 +59,7 @@ sudo apt-get install mysql-server
 ```
 mysql -u root -p
 % create database cfj_election_front_production default character set utf8;
-% CREATE USER 'cfj_election_front'%'localhost' IDENTIFIED BY 'password';
+% CREATE USER 'cfj_election_front'@'localhost' IDENTIFIED BY 'password';
 % GRANT ALL PRIVILEGES ON cfj_election_front_production.* TO 'cfj_election_front'@'localhost';
 ```
 
