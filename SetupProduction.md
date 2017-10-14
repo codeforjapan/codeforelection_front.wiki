@@ -120,9 +120,10 @@ sudo chown deployer /var/www/codeforelection_front/
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCqQIsrYTwZKlkLzIF74uk+dNAy0MUFTDtjeRfHQ+TVqlRPvLZbIxdvo6+BMhd6a+mv/KjBUHQ5TF40u7acZHV58htvX2fVpTi63jasOOAtGsBGgnOf0fwr6VV0T6BiIc2gHy9p6c6fdlpBfwIGxgzCFCKejoGZnMHMxiweWG7f2kuuE31GFVTUQcX1Q3ZbC77ie4XKGa+GJf+jX23bmRDgHmUHm4eerrzu3KqqRtZjBoJWkQzuTgXvx4rqeUwqj/LovOheffpt+42TOpmrsBre355DwMBXsCerq+ZYEQ+O8wIpK5HUoWDYDYT0amxuoPgj3OTqnyge3daQficF0qsp hal@hal-sk.local
 ```
 
-## publish code to the server
+## deploy code to the server
 
-We use CircleCI to publish this repos. The first deployment will be failed
+We use CircleCI to publish this repos. The first deployment will be failed once.
+Please follow next instruction.
 
 ## copy database.yml and secrets.yml
 
@@ -132,3 +133,6 @@ vi /var/www/codeforelection_front/shared/config/secrets.yml
 ```
 
 (中身はそれぞれ現行のリポジトリものをコピーして、必要なパスワードをハードコーディングする)
+
+## deploy code to the server again
+
