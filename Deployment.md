@@ -13,7 +13,7 @@ During the process, the CI will run
 * run db:seed task
 * restart unicorn
 
-# Run rake tasks
+# Run rake tasks using capistrano from Docker host
 
 If you want to run rake tasks on the server, below steps will be needed.
 
@@ -31,3 +31,19 @@ cp ~/.ssh/id_rsa ./.ssh/
  docker-compose exec app bundle exec cap production deploy:graydb_import
 ```
 * The task should be written in condig/deploy.rb
+
+# Run rails related commands on the production server
+
+1. login to the production server
+
+2. move to the project directory
+
+```
+cd /var/www/codeforelection_front/current
+```
+
+3. run run_rails_cmd.sh with commands you want to run
+
+```
+ ./run_rails_cmd.sh rake graydb:import
+```
