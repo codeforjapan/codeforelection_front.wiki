@@ -128,11 +128,15 @@ Please follow next instruction.
 ## copy database.yml and secrets.yml
 
 ```
+cd /var/www/codeforelection_front/shared/config
+curl https://raw.githubusercontent.com/codeforjapan/codeforelection_front/master/config/database.yml -o database.yml
+curl https://raw.githubusercontent.com/codeforjapan/codeforelection_front/master/config/secrets.yml -o secrets.yml
+
+# edit password
 vi /var/www/codeforelection_front/shared/config/database.yml
+# edit secret key
 vi /var/www/codeforelection_front/shared/config/secrets.yml
 ```
-
-(中身はそれぞれ現行のリポジトリものをコピーして、必要なパスワードをハードコーディングする)
 
 ## deploy code to the server again
 
