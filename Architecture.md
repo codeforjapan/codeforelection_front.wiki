@@ -8,3 +8,5 @@ Production branch に push をすると、Circle CI を通じて上記サーバ�
 環境としては、Circle CI と Capistrano を使っています。
 
 サーバ側は、nginx + unicorn です。
+
+詳しくは [How to Deploy](Deployment) を参照のこと
