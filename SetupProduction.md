@@ -143,3 +143,16 @@ vi /var/www/codeforelection_front/shared/config/secrets.yml
 
 ## deploy code to the server again
 
+## Setup ssh
+
+Follow instructions in [here](https://certbot.eff.org/#ubuntutyakkety-nginx)
+
+```
+$ sudo apt-get update
+$ sudo apt-get install software-properties-common
+$ sudo add-apt-repository ppa:certbot/certbot
+$ sudo apt-get update
+$ sudo apt-get install python-certbot-nginx 
+$ sudo certbot --nginx
+```
+
