@@ -6,4 +6,4 @@ Welcome to the codeforelection_front wiki!
 
 [How to deploy](Deployment)
 
-[Branch Rules]
+[Branch Rules](BranchRules)
