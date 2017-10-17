@@ -22,6 +22,6 @@
 5. github 側で、master ブランチに [Pull Request](https://github.com/codeforjapan/codeforelection_front/compare) を送ります。
 6. レビュアーがレビューを行い問題なければマージをします。マージが終わったらリモートブランチは削除します。
 7. 必要に応じて、master ブランチから production ブランチにも Pull Request を送りリリース作業を行います。
-8. Pull Request レビュアーにが受け入れられ、マージの確認ができたら、ローカルの master ブランチで `git pull origin master` を実行しサーバの変更を反映させたあと、該当のfeatureブランチも削除します。
+8. Pull Request レビュアーにが受け入れられ、マージの確認ができたら、ローカルの master ブランチで `git pull origin master` を実行しサーバの変更を反映させたあと、該当のローカルfeatureブランチも削除します。
 
 以上
