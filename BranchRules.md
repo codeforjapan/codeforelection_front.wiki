@@ -16,10 +16,10 @@
 ※ [git flow](https://github.com/nvie/gitflow)をインストールしておくと便利。`git flow init`で答える内容は全てデフォルトでOK
 
 1. 作業に対応する issue が無ければ、まず issue を作りましょう。
-2. master ブランチを使い feature ブランチを作ります。 `branch -b feature/add_hoge` など。(git flow の場合は git flow feature [機能名] start )
+2. master ブランチを使い feature ブランチを作ります。 `branch -b feature/add_hoge` など。(git flow の場合は git flow feature start [機能名])
 3. 普通に作業をして、commit をします。
-4. 作業が終わったら、作業内容をリモートに push します。`git push origin feature/add_hoge`。(git flow の場合は git flow feature [機能名] publish)
-5. github 側で、master ブランチに [Pull Request](https://github.com/codeforjapan/codeforelection_front/compare) を送ります。
+4. 作業が終わったら、作業内容をリモートに push します。`git push origin feature/add_hoge`。(git flow の場合は git flow feature publish [機能名])
+5. github 側で、master ブランチに [Pull Request](https://github.com/codeforjapan/codeforelection_front/compare) を送ります。その際、対応する issue 番号を書くと良いでしょう。
 6. レビュアーがレビューを行い問題なければマージをします。マージが終わったらリモートブランチは削除します。
 7. 必要に応じて、master ブランチから production ブランチにも Pull Request を送りリリース作業を行います。
 8. Pull Request レビュアーにが受け入れられ、マージの確認ができたら、ローカルの master ブランチで `git pull origin master` を実行しサーバの変更を反映させたあと、該当のローカルfeatureブランチも削除します。
